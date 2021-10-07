@@ -1,3 +1,10 @@
+# End-Users
+* Dr Dawn MacIssac | Coordinator/Advisor for SWE
+* Dr. Yevgen Biletskiy | Co-coordinator/Advisor for SWE
+* Dr. Adam Wilson | Advisor for EE
+
+
+
 # Team Members
 * Owen Lee | Project Owner 
 * Allie Griffin | Scrum Master
