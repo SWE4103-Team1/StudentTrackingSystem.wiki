@@ -7,7 +7,7 @@ Ocelot is a student Tracking System [computer-aided audit tool](https://en.wikip
 * Specific permissions in register/login, (advisor vs coordinator varies access).
 * A formal data model created from extracted .txt data provided by UNB.
 * A login page, including email, password for safety precautions.
-* Student counts, based off co-op, specified courses, semesters, programs, and rank.
+* Student counts based off co-op, specified courses, semesters, programs, and rank.
 * Advisors are capable of listing grade distributions by course and by area.
 * An advisor can generate a course matrix with grades, so student paths/graduate eligibility can be determined with a visual tool.
 * An advisor can generate a textual audit to see progress of students courses taken, compared to the courses needed.
