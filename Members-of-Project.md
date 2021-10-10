@@ -1,7 +1,7 @@
 # End-Users
-* Dr Dawn MacIssac | Coordinator/Advisor for SWE
-* Dr. Yevgen Biletskiy | Co-coordinator/Advisor for SWE
-* Dr. Adam Wilson | Advisor for EE
+* Dr Dawn MacIssac | Coordinator/Advisor for Software Engineering
+* Dr. Yevgen Biletskiy | Co-coordinator/Advisor for Software Engineering
+* Dr. Adam Wilson | Advisor for Electrical Engineering
 
 
 
