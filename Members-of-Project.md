@@ -6,7 +6,7 @@
 
 
 # Team Members
-* Owen Lee | Project Owner 
+* Owen Lee | Project Owner
 * Allie Griffin | Scrum Master
 * Justen Di Ruscio | Head of Back End
 * Paul Walsh | Head of Front End
